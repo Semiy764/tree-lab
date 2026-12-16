@@ -47,7 +47,7 @@
 ```bash
 git clone https://github.com/semiy764/tree-lab.git
 cd tree-lab                                       
-                   
+#وارد فایل index.html شوید                          
 
 ```
 
