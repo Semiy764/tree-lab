@@ -46,7 +46,7 @@
 
 ```bash
 git clone https://github.com/semiy764/tree-lab.git
-     cd tree-lab      
+                               cd tree-lab      
 # فایل index.html را در مرورگر باز کنید
 ```
 
