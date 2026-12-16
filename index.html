@@ -111,7 +111,7 @@ const NS='http://www.w3.org/2000/svg';
 function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent.appendChild(e);return e}
 function draw(){
   const svg=$('svg');svg.textContent='';
-  if(!root){svg.setAttribute('width',300);svg.setAttribute('height',160);const t=el('text',{x:150,y:80,'text-anchor':'middle',fill:'currentColor'},svg);t.textContent='برای ساخت ریشه «افزودن» را بزن';return}
+  if(!root){svg.setAttribute('width',300);svg.setAttribute('height',160);const t=el('text',{x:150,y:80,'text-anchor':'middle',fill:'currentColor'},svg);t.textContent='برای اضافه کردن ریشه «ساخت ریشه» را بزن';return}
   const pos={};let leaf=0,depth=0;
   (function place(id,d){depth=Math.max(depth,d);const k=nodes[id].kids;k.forEach(c=>place(c,d+1));
     pos[id]={x:k.length?(pos[k[0]].x+pos[k[k.length-1]].x)/2:40+leaf++*64,y:40+d*84}})(root,0);
